@@ -40,6 +40,10 @@ use `npm publish`
 ## Change log
 
 26'
+### 5.4.0-release
+- updated `xa-zephyr-orange` theme
+- updated lib to `5.3.5`
+
 ### 5.3.31-release
 - added `xa-zephyr-orange` theme
 
