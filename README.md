@@ -82,7 +82,7 @@ use `npm publish`
 
 
 <p align="center">
-  <img width="200" height="200" src="https://bootswatch.com/_assets/img/logo-dark.svg">
+  <img width="200" height="200" src="https://bootswatch.com/_assets/img/logo.png">
 </p>
 
 <h3 align="center">Bootswatch</h3>
