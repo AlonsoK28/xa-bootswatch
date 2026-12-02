@@ -154,6 +154,7 @@ thead th {
 }
 
 .breadcrumb {
+  align-items: center;
   font-size: $font-size-sm;
   font-weight: 500;
   border: 1px solid var(--bs-secondary-bg);
@@ -161,7 +162,7 @@ thead th {
   box-shadow: $box-shadow;
 
   &-item {
-    padding: 1rem .5rem 1rem 0;
+    padding-right: .5rem;
   }
 }
 
