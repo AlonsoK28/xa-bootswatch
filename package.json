@@ -1,7 +1,7 @@
 {
   "name": "xa-bootswatch",
   "description": "Bootswatch is a collection of themes for Bootstrap used in xadani platform.",
-  "version": "5.4.0",
+  "version": "5.4.1",
   "author": "Thomas Park",
   "homepage": "https://bootswatch.com",
   "license": "MIT",

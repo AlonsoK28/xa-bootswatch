@@ -40,6 +40,9 @@ use `npm publish`
 ## Change log
 
 26'
+### 5.4.1-release
+- updated `xa-zephyr-orange` theme
+
 ### 5.4.0-release
 - updated `xa-zephyr-orange` theme
 - updated lib to `Bootstrap 5.3.8`
