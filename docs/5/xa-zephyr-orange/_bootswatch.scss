@@ -62,9 +62,7 @@ $web-font-path: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700
 // Buttons
 
 .btn-secondary,
-.btn-light,
-.btn-outline-secondary,
-.btn-outline-light {
+.btn-light {
   color: $gray-900;
 
   &:disabled,
@@ -73,8 +71,7 @@ $web-font-path: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700
   }
 }
 
-.btn-secondary,
-.btn-outline-secondary {
+.btn-secondary {
   border-color: shade-color($secondary, 10%);
 
   &:hover,
@@ -84,14 +81,29 @@ $web-font-path: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700
   }
 }
 
-.btn-light,
-.btn-outline-light {
+.btn-light {
   border-color: shade-color($light, 10%);
 
   &:hover,
   &:active {
     background-color: shade-color($light, 10%);
     border-color: shade-color($light, 10%);
+  }
+}
+
+.btn-outline-secondary {
+  @include button-outline-variant($gray-700, $gray-900, shade-color($secondary, 10%), $gray-700, $gray-900);
+}
+
+.btn-outline-light {
+  @include button-outline-variant($gray-700, $gray-900, shade-color($light, 10%), $gray-700, $gray-900);
+}
+
+@include color-mode(dark) {
+  .btn-outline-secondary,
+  .btn-outline-light,
+  .btn-outline-dark {
+    @include button-outline-variant($gray-300, $gray-900, $gray-300, $gray-300, $gray-900);
   }
 }
 
