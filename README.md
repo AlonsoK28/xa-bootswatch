@@ -41,6 +41,9 @@ use `npm publish`
 
 26'
 
+### 5.7.0-release
+- added `xa-lumen-red` theme
+
 ### 5.6.0-release
 - added `xa-materia` theme
 
