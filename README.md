@@ -40,6 +40,10 @@ use `npm publish`
 ## Change log
 
 26'
+
+### 5.6.0-release
+- added `xa-materia` theme
+
 ### 5.5.0-release
 - added `xa-brite` theme
 
